@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   applicationName: "Smart Brain Creations",
   generator: "v0.app",
   keywords: ["creative lab for schools", "digital lab", "NEP 2020", "AVGC sector", "Gen AI learning", "game development", "animation", "Bangalore"],
+  manifest: "/favicon_io/site.webmanifest",
   openGraph: {
     title: "Smart Brain Creations | Gen AI-Integrated Creative & Digital Labs",
     description: "NEP 2020-aligned, hands-on learning in creative practice, Gen AI and the AVGC sector for Classes 1–12.",
@@ -17,11 +18,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon_io/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon_io/favicon-16x16.png", sizes: "16x16", type: "image/png" },
     ],
-    apple: "/apple-icon.png",
+    apple: "/favicon_io/apple-touch-icon.png",
   },
 }
 
